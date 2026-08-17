@@ -1,0 +1,536 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Georgia, "Times New Roman", serif;
+
+    background: #f7f2e9;
+
+    color: #58758c;
+
+    text-align: center;
+}
+
+
+
+/* HERO */
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.small-title {
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+h1 {
+    font-size: 70px;
+    font-weight: normal;
+    margin: 5px;
+}
+
+.ampersand {
+    font-size: 35px;
+    font-style: italic;
+}
+
+.bride {
+    letter-spacing: 8px;
+    margin-top: 25px;
+    color: #555;
+}
+
+.flower-line {
+    margin: 30px 0;
+    font-size: 30px;
+}
+
+.invitation-text {
+    color: #555;
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+
+
+/* BUTTON */
+
+button {
+    border: none;
+    background: #285985;
+    color: white;
+
+    padding: 15px 35px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+
+/* SECTIONS */
+
+section {
+    padding: 80px 20px;
+}
+
+h2 {
+    font-size: 32px;
+    letter-spacing: 4px;
+    font-weight: normal;
+}
+
+
+/* GALLERY */
+
+.photos {
+    max-width: 900px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+.photos img {
+    width: 100%;
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    border: 1px solid #ddd;
+}
+
+
+/* RECEPTION */
+
+.reception {
+    background: #f4f1eb;
+}
+
+.info-title {
+    letter-spacing: 3px;
+    margin: 30px 0;
+}
+
+.info {
+    font-size: 25px;
+    margin: 15px;
+}
+
+.location {
+    margin-top: 30px;
+    font-size: 18px;
+}
+
+
+/* GUEST BOOK */
+
+.guestbook {
+    min-height: 100vh;
+}
+
+input,
+textarea {
+    display: block;
+
+    width: 90%;
+    max-width: 600px;
+
+    margin: 20px auto;
+
+    padding: 18px;
+
+    border: 1px solid #aaa;
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    background: transparent;
+}
+
+textarea {
+    height: 150px;
+    resize: none;
+}
+
+#wishes {
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+.wish {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+    text-align: left;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 55px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .photos {
+        grid-template-columns: 1fr;
+    }
+
+    .photos img {
+        height: 300px;
+    }
+
+}
+/* =========================
+   OUR STORY
+========================= */
+.gallery {
+    background: linear-gradient(
+        135deg,
+        #f6efe4 0%,
+        #eef5f7 45%,
+        #dcecf2 100%
+    );
+
+    min-height: 100vh;
+
+    padding: 100px 20px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+  
+.gallery::before {
+    content: "✿";
+
+    position: absolute;
+    top: 40px;
+    left: 8%;
+
+    font-size: 70px;
+
+    color: rgba(120, 149, 170, 0.18);
+
+    transform: rotate(-20deg);
+}
+
+.gallery::after {
+    content: "❀";
+
+    position: absolute;
+    bottom: 40px;
+    right: 8%;
+
+    font-size: 90px;
+
+    color: rgba(155, 138, 115, 0.16);
+
+    transform: rotate(20deg);
+}
+
+.story-text {
+    max-width: 550px;
+    margin: 20px auto 45px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #68747c;
+}
+
+.photos {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto 30px;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+}
+
+
+
+.photo-card {
+    height: 300px;
+    overflow: hidden;
+
+    background: #e8e1d8;
+
+    border: 8px solid rgba(255, 255, 255, 0.65);
+
+    box-shadow: 0 15px 35px rgba(50, 60, 70, 0.15);
+
+    border-radius: 3px;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.6s ease;
+}
+
+.photo-card:hover img {
+    transform: scale(1.04);
+}
+
+.story-quote {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 20px;
+    font-style: italic;
+
+    color: #536b7e;
+
+    margin: 20px auto 35px;
+
+    max-width: 600px;
+}
+
+#continueButton {
+    margin-top: 5px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .gallery {
+        padding: 75px 15px;
+    }
+
+    .photos {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .photo-card {
+        height: 380px;
+    }
+
+}
+/* =========================
+   SOFT BABY BLUE + CREAM THEME
+========================= */
+
+body {
+    background: #f7f2e9;
+    color: #58758c;
+}
+
+/* OUR STORY */
+
+.gallery {
+    background: linear-gradient(
+        135deg,
+        #f7f0e5 0%,
+        #eef5f7 50%,
+        #dcecf2 100%
+    );
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* RECEPTION */
+
+.reception {
+    background: linear-gradient(
+        120deg,
+        #f8f2e8 0%,
+        #edf5f6 50%,
+        #dcecf2 100%
+    );
+
+    min-height: 70vh;
+    padding: 90px 20px;
+}
+
+/* GUEST BOOK */
+
+.guestbook {
+    background: linear-gradient(
+        135deg,
+        #dcecf2 0%,
+        #edf5f6 50%,
+        #f7f0e5 100%
+    );
+
+    min-height: 80vh;
+    padding: 90px 20px;
+}
+
+/* HEADINGS */
+
+h1,
+h2 {
+    color: #58758c;
+}
+
+/* SMALL TITLES */
+
+.small-title {
+    color: #8a7867;
+}
+
+/* FLOWERS */
+
+.flower-line,
+.flowers {
+    color: #8fb6c8;
+}
+
+/* BUTTONS */
+
+button {
+    background: #78a4ba;
+}
+
+button:hover {
+    background: #648fa7;
+}
+/* =========================
+   FULL PAGE SECTIONS
+========================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* كل صفحة تاخد شاشة كاملة */
+
+.hero,
+.gallery,
+.reception,
+.guestbook {
+    min-height: 100vh;
+    height: 100vh;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+/* =========================
+   OUR STORY
+========================= */
+
+.gallery {
+    padding: 40px 20px;
+}
+
+.gallery .photos {
+    max-width: 850px;
+    width: 90%;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 12px;
+
+    margin: 20px auto;
+}
+
+.gallery .photo-card {
+    height: 220px;
+}
+
+/* =========================
+   RECEPTION
+========================= */
+
+.reception {
+    padding: 40px 20px;
+}
+
+/* =========================
+   GUEST BOOK
+========================= */
+
+.guestbook {
+    padding: 40px 20px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .hero,
+    .gallery,
+    .reception,
+    .guestbook {
+        min-height: 100vh;
+        height: 100vh;
+        padding: 30px 15px;
+    }
+
+    .gallery .photos {
+        width: 95%;
+        gap: 8px;
+    }
+
+    .gallery .photo-card {
+        height: 150px;
+    }
+}

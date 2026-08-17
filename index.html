@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wedding Invitation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<audio id="music" loop>
+    <source src="music/music.mp3" type="audio/mpeg">
+</audio>
+
+    <!-- الصفحة الرئيسية -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">TOGETHER WITH THEIR FAMILIES</p>
+
+            <h1>Ahmed</h1>
+
+            <div class="ampersand">&</div>
+
+            <h1>NOUR</h1>
+
+            <p class="bride">BRIDE & GROOM</p>
+
+            <div class="flower-line">
+                ❀ ✿ ❀
+            </div>
+
+            <p class="invitation-text">
+                We invite you to celebrate our special day with us
+            </p>
+
+            <button onclick="scrollToGallery()">
+                VIEW INVITATION
+            </button>
+
+        </div>
+
+    </section>
+
+
+   <!-- OUR STORY -->
+<section class="gallery" id="gallery">
+
+    <p class="small-title">OUR STORY</p>
+
+    <h2>Moments of Us</h2>
+
+    <div class="flowers">✿ ❀ ✿</div>
+
+    <p class="story-text">
+        Every love story is beautiful,
+        but ours is our favorite.
+    </p>
+
+    <div class="photos">
+
+        <div class="photo-card">
+            <img src="images/photo1.jpg" alt="Ahmed & Hagar">
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo2.jpg" alt="Ahmed & Hagar">
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo3.jpg" alt="Ahmed & Hagar">
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo4.jpg" alt="Ahmed & Hagar">
+        </div>
+
+    </div>
+
+    <p class="story-quote">
+        "Two hearts, one journey, forever together."
+    </p>
+
+    <button id="continueButton">
+        CONTINUE
+    </button>
+
+</section>
+
+
+    <!-- Reception Information -->
+    <section class="reception">
+
+        <h2>RECEPTION INFO</h2>
+
+        <div class="flower-line">
+            ❀ ✿ ❀
+        </div>
+
+        <p class="info-title">
+            THE RECEPTION WILL TAKE PLACE AT
+        </p>
+
+        <p class="info">
+            20:00
+        </p>
+
+        <p class="info">
+            SATURDAY · 08 AUGUST 2026
+        </p>
+
+        <p class="location">
+            Alexandria, Egypt
+        </p>
+
+    </section>
+
+
+    <!-- Guest Book -->
+    <section class="guestbook">
+
+        <h2>GUEST BOOK</h2>
+
+        <div class="flower-line">
+            ❀ ✿ ❀
+        </div>
+
+        <input
+            type="text"
+            id="guestName"
+            placeholder="Your Name"
+        >
+
+        <textarea
+            id="guestMessage"
+            placeholder="Write your wishes..."
+        ></textarea>
+
+        <button onclick="sendWish()">
+            SEND WISHES
+        </button>
+
+        <div id="wishes"></div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
